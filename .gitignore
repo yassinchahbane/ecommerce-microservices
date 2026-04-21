@@ -1,0 +1,28 @@
+
+Paste:
+
+```gitignore
+# Backend
+backend/target/
+backend/.idea/
+backend/*.log
+
+# Frontend
+ecommerce-frontend/node_modules/
+ecommerce-frontend/.next/
+ecommerce-frontend/build/
+
+# Env
+.env
+.env.*
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
