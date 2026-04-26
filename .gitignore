@@ -1,6 +1,9 @@
 
 Paste:
 
+target/
+.idea/
+
 ```gitignore
 # Backend
 backend/target/
