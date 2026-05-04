@@ -1,0 +1,17 @@
+HTTP Request
+    ↓
+[Controller] - Validates input, extracts data
+    ↓ (OrderRequest DTO)
+[Service] - Business logic, calculations
+    ↓ (Order Entity)
+[Repository] - Database operations
+    ↓
+Database (MySQL/PostgreSQL)
+    ↓
+[Repository] - Returns Order Entity
+    ↓
+[Service] - Converts to DTO, adds business data
+    ↓ (OrderResponse DTO)
+[Controller] - Sets HTTP status, returns response
+    ↓
+HTTP Response (JSON)
